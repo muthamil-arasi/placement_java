@@ -9,5 +9,4 @@ public class CharWithSpace {
 			System.out.print(a.charAt(i));
 		}
 	}
-
 }
